@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Daily 2027 ｜ 日々の作品帖</title>
+<meta name="description" content="毎日ひとつ、つくったものを日付順に。カレンダーからその日の作品を開けます。">
+<meta name="theme-color" content="#f9f5ea"><style>
+:root{color-scheme:light;--ink:#432f2a;--red:#bd4435;--line:#d8cbb8}
+*{box-sizing:border-box}
+body{margin:0;background:#f9f5ea;color:var(--ink);font-family:"Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;-webkit-font-smoothing:antialiased}
+body:before,body:after{content:"";display:block;height:8px;background:repeating-conic-gradient(#c7a467 0 25%,#eedfbb 0 50%) 0 0/16px 16px}
+main{width:min(1180px,90%);margin:auto;min-height:calc(100svh - 16px)}
+a{color:inherit;text-decoration:none}a:focus-visible,button:focus-visible{outline:3px solid #bb4335;outline-offset:3px}
+header,footer,.row,.count,.open,.nav,.logo{display:flex;align-items:center;justify-content:space-between}
+header{border-bottom:1px solid var(--line);padding:28px 0 23px}
+h1,h2,h3,p{margin:0}.logo{gap:13px;font:700 clamp(32px,4vw,50px)/1 Georgia,serif;letter-spacing:-.055em}
+.logo em{font-weight:400;color:var(--red)}.logo svg{width:1em;height:1em}
+.count{gap:13px;font-size:13px;font-weight:bold;letter-spacing:.08em}.count strong{color:var(--red);font:italic 32px Georgia}
+.lead{display:grid;grid-template-columns:minmax(0,1.92fr) minmax(284px,1fr);gap:clamp(32px,5vw,76px);padding:clamp(42px,6vw,84px) 0;align-items:center}
+.art{display:block;position:relative;background:#fffefa;padding:clamp(8px,1vw,14px);transform:rotate(-1.8deg);box-shadow:1px 1px 0 #e7dccc,0 10px 25px #7d58201e;transition:transform .3s ease}
+.art:before{content:"";position:absolute;top:-10px;left:40%;width:20%;height:clamp(20px,2.6vw,34px);background:repeating-linear-gradient(120deg,#c597465c 0 6px,#eec46755 6px 12px),#ffe0a66b;transform:rotate(-3deg)}
+img,.empty{display:block;width:100%;height:auto;aspect-ratio:8/5;object-fit:contain;background:#f1e7d4}
+.empty{display:grid;place-items:center;font:italic 44px Georgia;color:var(--red)}
+.row{justify-content:flex-start;gap:14px;font-size:13px;letter-spacing:.08em;font-weight:bold}.row time{font:700 16px Georgia;color:var(--red)}
+h2{font-size:clamp(22px,2.05vw,32px);letter-spacing:-.04em;line-height:1.45;margin:11px 0 12px;text-wrap:balance;overflow-wrap:anywhere}
+p{font-size:14px;line-height:1.95;color:#745e53}
+.open{padding:13px 21px;background:var(--red);color:#fffaf3;border-radius:99px;width:fit-content;gap:27px;font-size:14px;letter-spacing:.05em;font-weight:700;margin:18px 0 26px}
+.open span{font-size:19px;line-height:1}
+.calendar{border-top:1px solid var(--line);padding-top:18px;position:relative}.month h3{text-align:center;font-size:16px;line-height:32px;letter-spacing:.06em}
+.nav{position:absolute;inset:18px 0 auto;pointer-events:none}
+button{pointer-events:auto;border:0;background:transparent;color:var(--ink);font-size:23px;cursor:pointer;width:36px;height:32px;border-radius:50%}button:disabled{opacity:.16;cursor:default}
+.grid{display:grid;grid-template-columns:repeat(7,1fr);justify-items:center;align-items:center;gap:3px 0;margin-top:8px;font:15px Georgia;font-variant-numeric:tabular-nums}
+.grid b{font:11px sans-serif;padding:5px;color:#866f57}.grid b:first-child{color:var(--red)}.grid span,.grid a{display:grid;place-items:center;width:32px;height:32px;border-radius:100%}.grid span{color:#8a796b}.grid a{color:#fff;background:var(--red);font-weight:bold}
+.all{border-top:1px solid var(--line);padding:25px 0 54px}.all h2{font-size:21px}.more{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:38px 22px;margin-top:25px}.more time{display:block;font:italic 16px Georgia;color:var(--red);margin:12px 0 5px}.more strong{font-size:15px;overflow-wrap:anywhere}
+footer{border-top:1px solid var(--line);padding:23px 0 32px;font:italic 16px Georgia;color:#765e4e}footer span{font:12px sans-serif;letter-spacing:.06em}
+@media(hover:hover){.art:hover{transform:rotate(0) translateY(-3px)}.open:hover,.grid a:hover{background:#963321}.more a:hover,button:enabled:hover{color:var(--red)}}
+@media(max-width:760px){main{width:min(89%,530px)}header{padding:19px 0}.count{font-size:11px;gap:6px}.count strong{font-size:24px}.lead{grid-template-columns:1fr;padding:40px 0 33px;gap:30px}.logo{gap:8px}.more{grid-template-columns:repeat(2,minmax(0,1fr));gap:25px 15px}.open{width:100%;justify-content:center;padding:16px}.grid span,.grid a{height:36px;width:36px}footer{font-size:13px}footer span{font-size:11px}}
+@media(prefers-reduced-motion:reduce){.art{transition:none}}
+</style></head>
+<body><main>
+<header><h1 class="logo"><svg aria-hidden="true" viewBox="-30 -30 60 60"><g fill="#bd4435"><circle cx="0" cy="-15" r="13.5" transform="rotate(0)"/><circle cx="0" cy="-15" r="13.5" transform="rotate(72)"/><circle cx="0" cy="-15" r="13.5" transform="rotate(144)"/><circle cx="0" cy="-15" r="13.5" transform="rotate(216)"/><circle cx="0" cy="-15" r="13.5" transform="rotate(288)"/></g><circle r="6.5" fill="#f7d686"/></svg><span>Daily <em>2027</em></span></h1><div class="count"><strong>1</strong>作品</div></header>
+<div class="lead">
+<a class="art" href="01/01/index.html" aria-label="ひつじのMokoと迎えるお正月を開く"><img loading="eager" src="01/01/cover.webp" alt="ひつじのMokoと迎えるお正月"></a>
+<div class="notes"><div class="row"><time datetime="2027-01-01">2027 . 01 . 01</time>3D・Web年賀状</div>
+<h2>ひつじのMokoと迎えるお正月</h2><p>ドラッグでくるり。長押しでふわふわの毛をなでて、好きな角度で年賀状を保存できます。</p>
+<a class="open" href="01/01/index.html">作品をひらく <span aria-hidden="true">↗</span></a>
+<div class="calendar" aria-label="日付から作品を探す"><div class="nav"><button id="prev" aria-label="前の作品月">‹</button><button id="next" aria-label="次の作品月">›</button></div>
+<div aria-live="polite"><section class="month" id="m01"><h3>2027年 1月</h3><div class="grid"><b>日</b><b>月</b><b>火</b><b>水</b><b>木</b><b>金</b><b>土</b><i></i><i></i><i></i><i></i><i></i><a href="01/01/index.html" title="ひつじのMokoと迎えるお正月" aria-label="1日 ひつじのMokoと迎えるお正月">1</a><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10</span><span>11</span><span>12</span><span>13</span><span>14</span><span>15</span><span>16</span><span>17</span><span>18</span><span>19</span><span>20</span><span>21</span><span>22</span><span>23</span><span>24</span><span>25</span><span>26</span><span>27</span><span>28</span><span>29</span><span>30</span><span>31</span></div></section></div></div></div></div>
+
+<footer>Daily / 2027<span>日々の作品帖</span></footer>
+</main><script>(function interaction(){
+ const months=[...document.querySelectorAll('.month')], prev=document.querySelector('#prev'),next=document.querySelector('#next');
+ let at=months.length-1;
+ function show(i){
+  at=Math.max(0,Math.min(i,months.length-1));
+  months.forEach((m,j)=>m.hidden=at!==j);
+  prev.disabled=at===0;next.disabled=at===months.length-1;
+ }
+ show(at);prev.onclick=()=>show(at-1);next.onclick=()=>show(at+1);
+ if(location.protocol!=='file:')for(const a of document.querySelectorAll('a[href$="index.html"]'))a.href=a.href.slice(0,-10);
+})()</script></body></html>
